@@ -5,6 +5,10 @@
 <p align="center"><strong>Store small secrets using the platform’s protected storage.</strong></p>
 
 <p align="center">
+  <a href="https://packagist.org/packages/surfacephp/secure-storage"><img alt="Packagist downloads" src="https://img.shields.io/packagist/dt/surfacephp/secure-storage?style=flat-square&amp;logo=packagist"></a>
+</p>
+
+<p align="center">
   <a href="#installation">Installation</a> ·
   <a href="#usage">Usage</a> ·
   <a href="src/SecureStorage.php">PHP API</a> ·
